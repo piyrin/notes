@@ -34,3 +34,4 @@
 "event_logs:sources:reimport_started": {"key":"sources:reimport_started","ct":3,"first_at":1783245202813,"last_at":1783245678243,"class_name":"EventLog","event_sources":{"run_re_import":3}},
 "event_logs:sources:reimport_progress": {"key":"sources:reimport_progress","ct":3,"first_at":1783245202816,"last_at":1783245678245,"class_name":"EventLog","event_sources":{"run_re_import":3}},
 "event_logs:sources:reimport_completed": {"key":"sources:reimport_completed","ct":3,"first_at":1783245202816,"last_at":1783245678245,"class_name":"EventLog","event_sources":{"run_re_import":3}},
+"event_logs:sources:modified": {"key":"sources:modified","ct":32,"first_at":1783245185375,"last_at":1783245693724,"class_name":"EventLog","event_sources":{"obsidian:workspace.editor-change":28,"obsidian:vault.modify":4}},
