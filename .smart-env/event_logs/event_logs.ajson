@@ -41,3 +41,6 @@
 "event_logs:sources:reimport_started": {"key":"sources:reimport_started","ct":4,"first_at":1783245202813,"last_at":1783245740312,"class_name":"EventLog","event_sources":{"run_re_import":4}},
 "event_logs:sources:reimport_progress": {"key":"sources:reimport_progress","ct":4,"first_at":1783245202816,"last_at":1783245740314,"class_name":"EventLog","event_sources":{"run_re_import":4}},
 "event_logs:sources:reimport_completed": {"key":"sources:reimport_completed","ct":4,"first_at":1783245202816,"last_at":1783245740314,"class_name":"EventLog","event_sources":{"run_re_import":4}},
+"event_logs:sources:opened": {"key":"sources:opened","ct":6,"first_at":1783244937264,"last_at":1783248252129,"class_name":"EventLog","event_sources":{"active-leaf-change":6}},
+"event_logs:sources:created": {"key":"sources:created","ct":4,"first_at":1783245564537,"last_at":1783248268882,"class_name":"EventLog","event_sources":{"obsidian:vault.create":4}},
+"event_logs:sources:renamed": {"key":"sources:renamed","ct":8,"first_at":1783245568455,"last_at":1783248271112,"class_name":"EventLog","event_sources":{"obsidian:vault.rename":8}},
