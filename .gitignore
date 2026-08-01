@@ -7,9 +7,8 @@
 # 【可选】如果不想同步插件、主题等所有配置，取消下面这行的注释
 # .obsidian/
 
-# Smart Environment 本地生成数据（频繁变动 / 体积大，避免同步冲突）
-.smart-env/event_logs/
-.smart-env/embedding_models/
+# Smart Environment 插件本地数据（索引、日志、模型、配置均为本地生成，避免同步冲突）
+.smart-env/
 
 # Remotely Save 本地缓存
 .obsidian/plugins/remotely-save/data.json
