@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d73250cc7b34b8b5",
+        "id": "1dd30b0b2f6bd65c",
         "type": "tabs",
         "children": [
           {
-            "id": "0356a72e8baf4a59",
+            "id": "eda4b1df356bb83d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "命题逻辑基本概念.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "命题逻辑基本概念"
+              "title": "新标签页"
             }
           }
         ]
@@ -78,8 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b5ddfa306c19fda0",
@@ -95,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "第一章.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "第一章 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -184,6 +178,9 @@
       "bases:新建数据库": false
     }
   },
-  "active": "0356a72e8baf4a59",
-  "lastOpenFiles": []
+  "active": "d06e41a644c6955c",
+  "lastOpenFiles": [
+    "未命名.base",
+    "命题逻辑基本概念.md"
+  ]
 }
