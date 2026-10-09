@@ -2,5 +2,7 @@
   "obsidian-textgenerator-plugin",
   "smart-connections",
   "remotely-save",
-  "latex-assistant"
+  "math-completion",
+  "inline-toc",
+  "math-diagnostics"
 ]

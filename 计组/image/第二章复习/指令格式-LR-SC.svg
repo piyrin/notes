@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="350" viewBox="0 0 1600 350">
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="4" y="4" width="1591" height="341" rx="23" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="55" font-size="31" text-anchor="start" fill="#30363c">LR/SC：A 扩展中的 R 型原子指令布局</text>
+<text x="30" y="95" font-size="21" text-anchor="start" fill="#30363c">机器指令位号：31 → 0（从左到右）</text>
+<text x="124.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">31–27</text>
+<rect x="30.0" y="141" width="189.0" height="77" fill="#f6ebce" stroke="#697786" stroke-width="1.5"/>
+<text x="124.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">funct5</text>
+<text x="124.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">5 位</text>
+<text x="317.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">26</text>
+<rect x="223.0" y="141" width="189.0" height="77" fill="#f6ebce" stroke="#697786" stroke-width="1.5"/>
+<text x="317.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">aq</text>
+<text x="317.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">1 位</text>
+<text x="510.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">25</text>
+<rect x="416.0" y="141" width="189.0" height="77" fill="#f6ebce" stroke="#697786" stroke-width="1.5"/>
+<text x="510.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">rl</text>
+<text x="510.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">1 位</text>
+<text x="703.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">24–20</text>
+<rect x="609.0" y="141" width="189.0" height="77" fill="#e5f1e7" stroke="#697786" stroke-width="1.5"/>
+<text x="703.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">rs2</text>
+<text x="703.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">5 位</text>
+<text x="896.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">19–15</text>
+<rect x="802.0" y="141" width="189.0" height="77" fill="#e5f1e7" stroke="#697786" stroke-width="1.5"/>
+<text x="896.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">rs1</text>
+<text x="896.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">5 位</text>
+<text x="1089.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">14–12</text>
+<rect x="995.0" y="141" width="189.0" height="77" fill="#f6ebce" stroke="#697786" stroke-width="1.5"/>
+<text x="1089.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">funct3</text>
+<text x="1089.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">3 位</text>
+<text x="1282.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">11–7</text>
+<rect x="1188.0" y="141" width="189.0" height="77" fill="#e2efe6" stroke="#697786" stroke-width="1.5"/>
+<text x="1282.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">rd</text>
+<text x="1282.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">5 位</text>
+<text x="1475.5" y="127" font-size="22" text-anchor="middle" fill="#30363c">6–0</text>
+<rect x="1381.0" y="141" width="189.0" height="77" fill="#eedfe9" stroke="#697786" stroke-width="1.5"/>
+<text x="1475.5" y="190" font-size="27" text-anchor="middle" fill="#30363c">opcode</text>
+<text x="1475.5" y="256" font-size="22" text-anchor="middle" fill="#30363c">7 位</text>
+<text x="30" y="305" font-size="22" text-anchor="start" fill="#30363c">lr.w：rs2 固定为 0，rd 接收数据；sc.w：rs2 是待存数据，rd 接收成功/失败状态。</text>
+<text x="30" y="337" font-size="18" text-anchor="start" fill="#30363c">方框宽度为阅读示意；实际位数以下方标注为准。aq / rl 用于指定内存顺序。</text>
+</g></svg>

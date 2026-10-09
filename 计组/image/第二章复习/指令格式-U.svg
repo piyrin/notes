@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="350" viewBox="0 0 1600 350">
+<title>U 型：高位立即数</title>
+<desc>高 20 位来自立即数字段，低 12 位为 0；lui 装入结果，auipc 再加当前 PC。 字段实际位宽总和为32位。</desc>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="4" y="4" width="1591" height="341" rx="23" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30.00" y="55.00" font-size="31" text-anchor="start" fill="#30363c">U 型：高位立即数</text>
+<text x="30.00" y="95.00" font-size="21" text-anchor="start" fill="#70757c">机器指令位号：31 → 0（从左到右）</text>
+<text x="285.33" y="127.00" font-size="22" text-anchor="middle" fill="#30363c">31–12</text>
+<rect x="30.00" y="141" width="510.67" height="77" fill="#e1ebf8" stroke="#697786" stroke-width="1.5"/>
+<text x="285.33" y="190.00" font-size="29" text-anchor="middle" fill="#30363c">imm[31:12]</text>
+<text x="285.33" y="256.00" font-size="22" text-anchor="middle" fill="#30363c">20 位</text>
+<text x="800.00" y="127.00" font-size="22" text-anchor="middle" fill="#30363c">11–7</text>
+<rect x="544.67" y="141" width="510.67" height="77" fill="#e2efe6" stroke="#697786" stroke-width="1.5"/>
+<text x="800.00" y="190.00" font-size="29" text-anchor="middle" fill="#30363c">rd</text>
+<text x="800.00" y="256.00" font-size="22" text-anchor="middle" fill="#30363c">5 位</text>
+<text x="1314.67" y="127.00" font-size="22" text-anchor="middle" fill="#30363c">6–0</text>
+<rect x="1059.33" y="141" width="510.67" height="77" fill="#eedfe9" stroke="#697786" stroke-width="1.5"/>
+<text x="1314.67" y="190.00" font-size="29" text-anchor="middle" fill="#30363c">opcode</text>
+<text x="1314.67" y="256.00" font-size="22" text-anchor="middle" fill="#30363c">7 位</text>
+<text x="30.00" y="305.00" font-size="22" text-anchor="start" fill="#60666d">高 20 位来自立即数字段，低 12 位为 0；lui 装入结果，auipc 再加当前 PC。</text>
+<text x="30.00" y="337.00" font-size="18" text-anchor="start" fill="#888e96">方框宽度为阅读示意；实际位数以每个字段下方标注为准。</text>
+</g></svg>

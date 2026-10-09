@@ -17,3 +17,18 @@
 .DS_Store
 Thumbs.db
 .trash/
+# Device-specific workspace and plugin install backups
+.obsidian/workspace-mobile.json
+.obsidian/plugin-install-backups/
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/.cache/
+.obsidian/plugins/*/*.log
+
+# Locally installed build outputs; editable source lives in obsidian-math-workbench
+.obsidian/plugins/math-completion/
+.obsidian/plugins/inline-toc/
+.obsidian/plugins/math-diagnostics/
+
+# OS temporary files
+Desktop.ini
+*.tmp
