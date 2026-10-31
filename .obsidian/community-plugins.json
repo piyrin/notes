@@ -4,5 +4,6 @@
   "remotely-save",
   "math-completion",
   "inline-toc",
-  "math-diagnostics"
+  "math-diagnostics",
+  "copilot"
 ]
