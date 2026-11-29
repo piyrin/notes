@@ -32,3 +32,5 @@ Thumbs.db
 # OS temporary files
 Desktop.ini
 *.tmp
+# Large PPT courseware (local only, not synced)
+*.pptx
