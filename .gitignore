@@ -1,42 +1,24 @@
-# Obsidian 缓存与临时文件（必加，避免同步冲突）
-**/.obsidian/workspace
-**/.obsidian/workspace.json
-**/.obsidian/workspace-mobile.json
-**/.obsidian/cache
-**/.obsidian/*.tmp
+# Obsidian 本地配置、工作区与缓存（含根目录与嵌套子库，避免同步冲突及污染分享仓库）
+**/.obsidian/
 
-# 【可选】如果不想同步插件、主题等所有配置，取消下面这行的注释
-# .obsidian/
-
-# Smart Environment 插件本地数据（索引、日志、模型、配置均为本地生成，避免同步冲突）
+# Smart Environment 与各类 AI / 编辑器本地数据
 .smart-env/
+.copilot/
+copilot/
+.opencode/
+.kilo/
 
-# Obsidian Copilot 自动生成的模型目录缓存
-.copilot/model-catalog-cache.json
+# 本地编译/临时输出目录
+output/
 
-# Remotely Save 本地缓存
-.obsidian/plugins/remotely-save/data.json
-
-# 系统垃圾文件
+# 系统与 Office 临时垃圾文件
 .DS_Store
 Thumbs.db
-.trash/
-# Device-specific workspace and plugin install backups
-.obsidian/plugin-install-backups/
-.obsidian/plugins/*/data.json
-.obsidian/plugins/*/.cache/
-.obsidian/plugins/*/*.log
-
-# Locally installed build outputs; editable source lives in obsidian-math-workbench
-.obsidian/plugins/math-completion/
-.obsidian/plugins/inline-toc/
-.obsidian/plugins/math-diagnostics/
-
-# OS & Office temporary files
 Desktop.ini
+.trash/
 *.tmp
 ~$*
 
-# Large PPT courseware (local only, not synced)
+# 大体积 PPT 课件（仅本地留存，不上传）
 *.ppt
 *.pptx
