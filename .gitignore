@@ -8,8 +8,9 @@ copilot/
 .opencode/
 .kilo/
 
-# 本地编译/临时输出目录
+# 本地编译/临时输出目录与个人零散草稿
 output/
+latex/
 
 # 系统与 Office 临时垃圾文件
 .DS_Store
